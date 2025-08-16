@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>5G NR Simulation Analysis Report</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        h1 { color: #2c3e50; text-align: center; }
+        h2 { color: #34495e; border-bottom: 2px solid #3498db; padding-bottom: 10px; }
+        .summary { background-color: #f8f9fa; padding: 20px; border-radius: 8px; margin: 20px 0; }
+        .metric { display: inline-block; margin: 10px; padding: 15px; background-color: #e8f4fd; border-radius: 5px; }
+        .metric-value { font-size: 24px; font-weight: bold; color: #2980b9; }
+        .metric-label { font-size: 14px; color: #7f8c8d; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        th { background-color: #3498db; color: white; }
+        tr:nth-child(even) { background-color: #f2f2f2; }
+        .plots { text-align: center; margin: 20px 0; }
+        .plot-img { max-width: 100%; height: auto; margin: 10px; border: 1px solid #ddd; }
+    </style>
+</head>
+<body>
+    <h1>5G NR Simulation Analysis Report</h1>
+    <p><strong>Generated:</strong> 2025-08-17 02:42:37</p>
+    
+    <div class="summary">
+        <h2>Executive Summary</h2>
+        <div class="metric">
+            <div class="metric-value">12</div>
+            <div class="metric-label">Total Scenarios</div>
+        </div>
+        <div class="metric">
+            <div class="metric-value">6</div>
+            <div class="metric-label">UE Counts Tested</div>
+        </div>
+        <div class="metric">
+            <div class="metric-value">2</div>
+            <div class="metric-label">Simulation Types</div>
+        </div>
+    </div>
+    
+    <h2>Performance Analysis</h2>
+    <table>
+        <tr>
+            <th>Scenario</th>
+            <th>UEs</th>
+            <th>Type</th>
+            <th>Total Throughput (Mbps)</th>
+            <th>Avg per UE (Mbps)</th>
+            <th>Fairness Index</th>
+        </tr>
+
+        <tr>
+            <td>results_MU_25UEs</td>
+            <td>25</td>
+            <td>MU</td>
+            <td>0.204800</td>
+            <td>0.008192</td>
+            <td>1.0000</td>
+        </tr>
+
+        <tr>
+            <td>results_SU_30UEs</td>
+            <td>30</td>
+            <td>SU</td>
+            <td>0.024576</td>
+            <td>0.000819</td>
+            <td>1.0000</td>
+        </tr>
+
+        <tr>
+            <td>results_SU_25UEs</td>
+            <td>25</td>
+            <td>SU</td>
+            <td>0.020480</td>
+            <td>0.000819</td>
+            <td>1.0000</td>
+        </tr>
+
+        <tr>
+            <td>results_SU_20UEs</td>
+            <td>20</td>
+            <td>SU</td>
+            <td>0.016384</td>
+            <td>0.000819</td>
+            <td>1.0000</td>
+        </tr>
+
+        <tr>
+            <td>results_MU_15UEs</td>
+            <td>15</td>
+            <td>MU</td>
+            <td>0.122880</td>
+            <td>0.008192</td>
+            <td>1.0000</td>
+        </tr>
+
+        <tr>
+            <td>results_MU_10UEs</td>
+            <td>10</td>
+            <td>MU</td>
+            <td>0.081920</td>
+            <td>0.008192</td>
+            <td>1.0000</td>
+        </tr>
+
+        <tr>
+            <td>results_MU_30UEs</td>
+            <td>30</td>
+            <td>MU</td>
+            <td>0.245760</td>
+            <td>0.008192</td>
+            <td>1.0000</td>
+        </tr>
+
+        <tr>
+            <td>results_SU_5UEs</td>
+            <td>5</td>
+            <td>SU</td>
+            <td>0.004096</td>
+            <td>0.000819</td>
+            <td>1.0000</td>
+        </tr>
+
+        <tr>
+            <td>results_SU_10UEs</td>
+            <td>10</td>
+            <td>SU</td>
+            <td>0.008192</td>
+            <td>0.000819</td>
+            <td>1.0000</td>
+        </tr>
+
+        <tr>
+            <td>results_MU_5UEs</td>
+            <td>5</td>
+            <td>MU</td>
+            <td>0.040960</td>
+            <td>0.008192</td>
+            <td>1.0000</td>
+        </tr>
+
+        <tr>
+            <td>results_MU_20UEs</td>
+            <td>20</td>
+            <td>MU</td>
+            <td>0.163840</td>
+            <td>0.008192</td>
+            <td>1.0000</td>
+        </tr>
+
+        <tr>
+            <td>results_SU_15UEs</td>
+            <td>15</td>
+            <td>SU</td>
+            <td>0.012288</td>
+            <td>0.000819</td>
+            <td>1.0000</td>
+        </tr>
+
+    </table>
+    
+    <h2>Generated Plots</h2>
+    <div class="plots">
+        <img src="../plots/1_total_throughput_vs_ues.png" alt="Total Throughput vs UEs" class="plot-img">
+        <img src="../plots/2_su_vs_mu_comparison.png" alt="SU vs MU Comparison" class="plot-img">
+        <img src="../plots/3_jain_fairness_index.png" alt="Jain's Fairness Index" class="plot-img">
+        <img src="../plots/4_summary_statistics.png" alt="Summary Statistics" class="plot-img">
+    </div>
+    
+    <h2>Key Findings</h2>
+    <ul>
+        <li><strong>Scalability:</strong> Performance analysis across different UE densities</li>
+        <li><strong>Efficiency:</strong> Comparison between Single User (SU) and Multi User (MU) approaches</li>
+        <li><strong>Fairness:</strong> Resource allocation fairness using Jain's Fairness Index</li>
+        <li><strong>Throughput:</strong> Total and per-UE throughput measurements</li>
+    </ul>
+    
+    <h2>Recommendations</h2>
+    <ul>
+        <li>Analyze the trade-off between SU and MU performance for different UE densities</li>
+        <li>Consider fairness optimization for resource allocation</li>
+        <li>Evaluate scalability limits for the current system configuration</li>
+        <li>Investigate performance bottlenecks in high-density scenarios</li>
+    </ul>
+    
+</body>
+</html>

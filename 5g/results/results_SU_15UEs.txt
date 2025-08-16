@@ -1,0 +1,22 @@
+Simulation Type: SU
+Number of UEs: 15
+Total Throughput: 0.012288 Mbps
+Average Throughput per UE: 0.0008192 Mbps
+Jain's Fairness Index: 1
+
+Throughput per UE:
+UE 0: 0.0008192 Mbps
+UE 1: 0.0008192 Mbps
+UE 2: 0.0008192 Mbps
+UE 3: 0.0008192 Mbps
+UE 4: 0.0008192 Mbps
+UE 5: 0.0008192 Mbps
+UE 6: 0.0008192 Mbps
+UE 7: 0.0008192 Mbps
+UE 8: 0.0008192 Mbps
+UE 9: 0.0008192 Mbps
+UE 10: 0.0008192 Mbps
+UE 11: 0.0008192 Mbps
+UE 12: 0.0008192 Mbps
+UE 13: 0.0008192 Mbps
+UE 14: 0.0008192 Mbps

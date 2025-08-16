@@ -1,0 +1,66 @@
+# NS-3 build artifacts
+ns-3.45/build/
+ns-3.45/cmake-cache/
+ns-3.45/scratch/5g_nr_simulation.cc
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+*.out
+
+# Temporary files
+*.tmp
+*.temp
+
+# Results and plots (optional - you might want to keep these)
+# 5g/results/plots/*.png
+# 5g/results/*.txt
+# 5g/results/*.csv
+
+# NetAnim files
+*.xml

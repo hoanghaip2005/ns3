@@ -1,0 +1,13 @@
+scenarios,total_throughput,avg_throughput_per_ue,jain_fairness_index,n_ues,simulation_type
+results_MU_25UEs,0.2048,0.008192,1.0,25,MU
+results_SU_30UEs,0.024576,0.0008192,1.0,30,SU
+results_SU_25UEs,0.02048,0.0008192,1.0,25,SU
+results_SU_20UEs,0.016384,0.0008192,1.0,20,SU
+results_MU_15UEs,0.12288,0.008192,1.0,15,MU
+results_MU_10UEs,0.08192,0.008192,1.0,10,MU
+results_MU_30UEs,0.24576,0.008192,1.0,30,MU
+results_SU_5UEs,0.004096,0.0008192,1.0,5,SU
+results_SU_10UEs,0.008192,0.0008192,1.0,10,SU
+results_MU_5UEs,0.04096,0.008192,1.0,5,MU
+results_MU_20UEs,0.16384,0.008192,1.0,20,MU
+results_SU_15UEs,0.012288,0.0008192,1.0,15,SU
